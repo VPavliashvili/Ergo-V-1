@@ -2,6 +2,10 @@
 ![Ergo-V-1](https://i.imgur.com/eE1l5IV.jpeg)
 
 Ergo-V-1 is an open-source [QMK](https://qmk.fm/) powered, wired, ergonomic, split mechanical keyboard.<br>
+
+> [!NOTE]
+> You can see next version of this keyboard here: [Ergo-V-2](https://github.com/VPavliashvili/Ergo-V-2)
+
 This repository aims to answer three questions
  * Why? is this keyboard even a thing
  * What? parts do you need to build your own Ergo-V-1
